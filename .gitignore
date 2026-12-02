@@ -32,3 +32,12 @@ quarterzine.php
 
 zineappreciation.php
 sitebuild
+publish
+publish-template.html
+ship
+deploy.php
+deploy-manifest.txt
+composer.json
+composer.lock
+
+.env
