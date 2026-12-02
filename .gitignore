@@ -11,6 +11,7 @@ jots/
 bin/
 composer/
 vendor/
+deploy-lib/
 
 ## Files
 
