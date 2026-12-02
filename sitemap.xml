@@ -505,11 +505,31 @@
     </url>
 
     <url>
+        <!-- The Timeless Way Of Building by Christopher Alexander -->
+        <rlr:title>The Timeless Way Of Building by Christopher Alexander</rlr:title>
+        <loc>https://roadlessread.com/reviews/timelessbuilding</loc>
+        <lastmod>2026-03-31</lastmod>
+        <rlr:content>from Mar 2026's IndieWeb Book Club.</rlr:content>
+        <rlr:category>reviews</rlr:category>
+        <rlr:subcategory>non-fiction</rlr:subcategory>
+    </url>
+
+    <url>
         <!-- The Art Of Explanation by Ros Atkins -->
         <rlr:title>The Art Of Explanation by Ros Atkins</rlr:title>
         <loc>https://roadlessread.com/reviews/artexplanation</loc>
         <lastmod>2026-02-28</lastmod>
         <rlr:content>from Feb 2025's IndieWeb Book Club.</rlr:content>
+        <rlr:category>reviews</rlr:category>
+        <rlr:subcategory>non-fiction</rlr:subcategory>
+    </url>
+
+    <url>
+        <!-- The Hacienda by Peter Hook -->
+        <rlr:title>The Hacienda by Peter Hook</rlr:title>
+        <loc>https://roadlessread.com/reviews/hacienda</loc>
+        <lastmod>2026-01-31</lastmod>
+        <rlr:content>from Jan 2026's IndieWeb Book Club.</rlr:content>
         <rlr:category>reviews</rlr:category>
         <rlr:subcategory>non-fiction</rlr:subcategory>
     </url>
@@ -530,6 +550,16 @@
         <loc>https://roadlessread.com/reviews/understandcomic</loc>
         <lastmod>2025-12-04</lastmod>
         <rlr:content>from Nov 2025's IndieWeb Book Club.</rlr:content>
+        <rlr:category>reviews</rlr:category>
+        <rlr:subcategory>non-fiction</rlr:subcategory>
+    </url>
+
+    <url>
+        <!-- The Creative Act by Rick Rubin -->
+        <rlr:title>The Creative Act by Rick Rubin</rlr:title>
+        <loc>https://roadlessread.com/reviews/creativeact</loc>
+        <lastmod>2025-10-31</lastmod>
+        <rlr:content>from Oct 2025's IndieWeb Book Club.</rlr:content>
         <rlr:category>reviews</rlr:category>
         <rlr:subcategory>non-fiction</rlr:subcategory>
     </url>
