@@ -685,6 +685,16 @@
         <rlr:subcategory>shelf_source</rlr:subcategory>
     </url>
 
+    <url>
+        <!-- Shelf Source: Lars-Christian -->
+        <rlr:title>Shelf Source: Lars-Christian</rlr:title>
+        <loc>https://roadlessread.com/views/ss-larschristian</loc>
+        <lastmod>2026-12-21</lastmod>
+        <rlr:content>Steve Jobs, Schopenhauer on reading, and Piranesi.</rlr:content>
+        <rlr:category>views</rlr:category>
+        <rlr:subcategory>shelf_source</rlr:subcategory>
+    </url>
+
     <!-- TOOLS -->
 
     <url>
