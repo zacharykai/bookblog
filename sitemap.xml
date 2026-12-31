@@ -17,7 +17,7 @@
         <rlr:title>About</rlr:title>
         <loc>https://roadlessread.com/about</loc>
         <lastmod>2026-12-31</lastmod>
-        <rlr:content>the site's colophon, contact information, disclaimer, and review policy.</rlr:content>
+        <rlr:content>the site's story, colophon, and privacy policy.</rlr:content>
         <rlr:category>pages</rlr:category>
     </url>
 
@@ -45,6 +45,15 @@
         <loc>https://roadlessread.com/links</loc>
         <lastmod>2025-12-04</lastmod>
         <rlr:content>bookish things worth perusing galore! Begin an internet expedition.</rlr:content>
+        <rlr:category>pages</rlr:category>
+    </url>
+
+    <!-- Disclaimer -->
+    <url>
+        <rlr:title>Disclaimer</rlr:title>
+        <loc>https://roadlessread.com/disclaimer</loc>
+        <lastmod>2026-12-31</lastmod>
+        <rlr:content>affiliate links, book covers, and romance books.</rlr:content>
         <rlr:category>pages</rlr:category>
     </url>
 
