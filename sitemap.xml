@@ -16,7 +16,7 @@
     <url>
         <rlr:title>About</rlr:title>
         <loc>https://roadlessread.com/about</loc>
-        <lastmod>2025-12-04</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <rlr:content>the site's colophon, contact information, disclaimer, and review policy.</rlr:content>
         <rlr:category>pages</rlr:category>
     </url>
@@ -52,8 +52,8 @@
     <url>
         <rlr:title>Review Policy</rlr:title>
         <loc>https://roadlessread.com/reviewing</loc>
-        <lastmod>2026-03-08</lastmod>
-        <rlr:content>review request policy for authors and publishers. Currently closed.</rlr:content>
+        <lastmod>2026-12-31</lastmod>
+        <rlr:content>review request policy for authors and publishers.</rlr:content>
         <rlr:category>pages</rlr:category>
     </url>
 
