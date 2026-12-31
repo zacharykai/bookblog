@@ -465,6 +465,16 @@
     <!-- REVIEWS -->
 
     <url>
+        <!-- Broad Band by Claire L. Evans -->
+        <rlr:title>Broad Band by Claire L. Evans</rlr:title>
+        <loc>https://roadlessread.com/reviews/broadband</loc>
+        <lastmod>2026-06-03</lastmod>
+        <rlr:content>Jun 26's IndieWeb Book Club.</rlr:content>
+        <rlr:category>reviews</rlr:category>
+        <rlr:subcategory>non-fiction</rlr:subcategory>
+    </url>
+
+    <url>
         <!-- To Live by Yu Hua -->
         <rlr:title>To Live by Yu Hua</rlr:title>
         <loc>https://roadlessread.com/reviews/tolive</loc>
